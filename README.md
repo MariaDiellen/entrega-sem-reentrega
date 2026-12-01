@@ -4,7 +4,7 @@ Protótipo interativo de uma ideia para reduzir reentregas em marketplaces, nasc
 
 > **Projeto conceitual, sem vínculo com a Shopee.** Dados, rota e tempos são fictícios.
 
-**Demonstração online:** _(cole aqui o link da página compartilhada)_
+**Demonstração online:(https://mariadiellen.github.io/entrega-sem-reentrega/)
 
 ## O problema
 
